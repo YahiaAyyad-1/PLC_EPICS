@@ -1,0 +1,159 @@
+record(bo, "Start"){
+
+field(DESC, "Start Button from the GUI")
+field(DTYP, "s7nodave")
+field(OUT, "@myPlc M0.0 bool")
+}
+
+record(seq, "StartReset"){
+
+field(DOL1, "1")
+field(LNK1, "Start PP")
+field(DLY1, "0.0")
+
+field(DOL2, "0")
+field(LNK2, "Start pp")
+field(DLY2, "0.5")
+}
+
+record(ao, "MixingTimeSP"){
+
+field(DESC, "Mixing Time SetPoint")
+field(DTYP, "s7nodave")
+field(OUT, "@myPlc MD2 int32")
+field(EGU, "S")
+}
+
+record(ao, "TempTargSet"){
+
+field(DESC, "Target Temperature Set Point")
+field(DTYP, "s7nodave")
+field(OUT, "@myPlc MW12 int16")
+field(EGU, "C")
+}
+
+record(ai, "TempK"){
+
+field(DESC, "Temperature From TC-K")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc MW6 int16")
+field(SCAN, "1 second")
+}
+
+record(ai, "TempT"){
+
+field(DESC, "Temperature From TC-T")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc MW8 int16")
+field(SCAN, "1 second")
+}
+
+record(ai, "State"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc MW16 int16")
+field(SCAN, "1 second")
+}
+
+record(ai, "TIME_MIXING"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc MD22 int32")
+field(SCAN, "1 second")
+}
+
+record(ai, "TIME_HEATING"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc MD26 int32")
+field(SCAN, "1 second")
+}
+
+record(bi, "Inlet_1"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc Q8.0 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "Inlet_2"){
+
+field(DESC, "Filling The Solution")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc Q11.1 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "Mixing"){
+
+field(DESC, "The Mixer Is On")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc Q11.3 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "H_Level"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc I1.6 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "L_Level"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc I1.7 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "Heating"){
+
+field(DESC, "Heater is ON")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc Q11.4 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "Discharging"){
+
+field(DESC, "Discharging the Solution")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc Q11.2 bool")
+field(SCAN, "1 second")
+}
+
+record(ai, "Count"){
+
+field(DESC, "Count of Cycles")
+field(DTYP, "s7nodave")
+field(INP, "@myPlc MW14 int16")
+field(SCAN, "1 second")
+}
+
+record(bo, "Count:Reset:Button"){
+
+field(DTYP, "s7nodave")
+field(OUT, "@myPlc M30.0 bool")
+}
+
+record(bi, "EStop:1"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc I1.5 bool")
+field(SCAN, "1 second")
+}
+
+record(bi, "EStop:2"){
+
+field(DTYP, "s7nodave")
+field(INP, "@myPlc I1.4 bool")
+field(SCAN, "1 second")
+}
+
+
+
+
+ 
+
+
+
